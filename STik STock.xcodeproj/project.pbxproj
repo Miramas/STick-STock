@@ -1,0 +1,607 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AF3401022FC9C10000941FD3 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = AF3401012FC9C10000941FD3 /* Swinject */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF3400432FC9C10000941FD3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF34002D2FC9C0FF00941FD3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF3400342FC9C0FF00941FD3;
+			remoteInfo = "STik STock";
+		};
+		AF34004D2FC9C10000941FD3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF34002D2FC9C0FF00941FD3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF3400342FC9C0FF00941FD3;
+			remoteInfo = "STik STock";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AF3400352FC9C0FF00941FD3 /* STik STock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "STik STock.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF3400422FC9C10000941FD3 /* STik STockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "STik STockTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF34004C2FC9C10000941FD3 /* STik STockUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "STik STockUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF3402002FC9C10000941FD3 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AF3400372FC9C0FF00941FD3 /* Stik STock */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Stik STock";
+			sourceTree = "<group>";
+		};
+		AF3400452FC9C10000941FD3 /* STik STockTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "STik STockTests";
+			sourceTree = "<group>";
+		};
+		AF34004F2FC9C10000941FD3 /* STik STockUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "STik STockUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF3400322FC9C0FF00941FD3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF3401022FC9C10000941FD3 /* Swinject in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF34003F2FC9C10000941FD3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF3400492FC9C10000941FD3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AF34002C2FC9C0FF00941FD3 = {
+			isa = PBXGroup;
+			children = (
+				AF3402002FC9C10000941FD3 /* Config.xcconfig */,
+				AF3400372FC9C0FF00941FD3 /* Stik STock */,
+				AF3400452FC9C10000941FD3 /* STik STockTests */,
+				AF34004F2FC9C10000941FD3 /* STik STockUITests */,
+				AF3400362FC9C0FF00941FD3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF3400362FC9C0FF00941FD3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF3400352FC9C0FF00941FD3 /* STik STock.app */,
+				AF3400422FC9C10000941FD3 /* STik STockTests.xctest */,
+				AF34004C2FC9C10000941FD3 /* STik STockUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF3400342FC9C0FF00941FD3 /* STik STock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF3400562FC9C10000941FD3 /* Build configuration list for PBXNativeTarget "STik STock" */;
+			buildPhases = (
+				AF3400312FC9C0FF00941FD3 /* Sources */,
+				AF3400322FC9C0FF00941FD3 /* Frameworks */,
+				AF3400332FC9C0FF00941FD3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AF3400372FC9C0FF00941FD3 /* Stik STock */,
+			);
+			name = "STik STock";
+			packageProductDependencies = (
+				AF3401012FC9C10000941FD3 /* Swinject */,
+			);
+			productName = "STik STock";
+			productReference = AF3400352FC9C0FF00941FD3 /* STik STock.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF3400412FC9C10000941FD3 /* STik STockTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF3400592FC9C10000941FD3 /* Build configuration list for PBXNativeTarget "STik STockTests" */;
+			buildPhases = (
+				AF34003E2FC9C10000941FD3 /* Sources */,
+				AF34003F2FC9C10000941FD3 /* Frameworks */,
+				AF3400402FC9C10000941FD3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF3400442FC9C10000941FD3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AF3400452FC9C10000941FD3 /* STik STockTests */,
+			);
+			name = "STik STockTests";
+			packageProductDependencies = (
+			);
+			productName = "STik STockTests";
+			productReference = AF3400422FC9C10000941FD3 /* STik STockTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AF34004B2FC9C10000941FD3 /* STik STockUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF34005C2FC9C10000941FD3 /* Build configuration list for PBXNativeTarget "STik STockUITests" */;
+			buildPhases = (
+				AF3400482FC9C10000941FD3 /* Sources */,
+				AF3400492FC9C10000941FD3 /* Frameworks */,
+				AF34004A2FC9C10000941FD3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF34004E2FC9C10000941FD3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AF34004F2FC9C10000941FD3 /* STik STockUITests */,
+			);
+			name = "STik STockUITests";
+			packageProductDependencies = (
+			);
+			productName = "STik STockUITests";
+			productReference = AF34004C2FC9C10000941FD3 /* STik STockUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF34002D2FC9C0FF00941FD3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AF3400342FC9C0FF00941FD3 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					AF3400412FC9C10000941FD3 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = AF3400342FC9C0FF00941FD3;
+					};
+					AF34004B2FC9C10000941FD3 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = AF3400342FC9C0FF00941FD3;
+					};
+				};
+			};
+			buildConfigurationList = AF3400302FC9C0FF00941FD3 /* Build configuration list for PBXProject "STik STock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AF34002C2FC9C0FF00941FD3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AF3401002FC9C10000941FD3 /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AF3400362FC9C0FF00941FD3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF3400342FC9C0FF00941FD3 /* STik STock */,
+				AF3400412FC9C10000941FD3 /* STik STockTests */,
+				AF34004B2FC9C10000941FD3 /* STik STockUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF3400332FC9C0FF00941FD3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF3400402FC9C10000941FD3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF34004A2FC9C10000941FD3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF3400312FC9C0FF00941FD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF34003E2FC9C10000941FD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF3400482FC9C10000941FD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF3400442FC9C10000941FD3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF3400342FC9C0FF00941FD3 /* STik STock */;
+			targetProxy = AF3400432FC9C10000941FD3 /* PBXContainerItemProxy */;
+		};
+		AF34004E2FC9C10000941FD3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF3400342FC9C0FF00941FD3 /* STik STock */;
+			targetProxy = AF34004D2FC9C10000941FD3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AF3400542FC9C10000941FD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AF3400552FC9C10000941FD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AF3400572FC9C10000941FD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF3402002FC9C10000941FD3 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "miras.STik-STock";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AF3400582FC9C10000941FD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF3402002FC9C10000941FD3 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "miras.STik-STock";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AF34005A2FC9C10000941FD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "miras.STik-STockTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/STik STock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/STik STock";
+			};
+			name = Debug;
+		};
+		AF34005B2FC9C10000941FD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "miras.STik-STockTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/STik STock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/STik STock";
+			};
+			name = Release;
+		};
+		AF34005D2FC9C10000941FD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "miras.STik-STockUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "STik STock";
+			};
+			name = Debug;
+		};
+		AF34005E2FC9C10000941FD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 295Y3UQ27H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "miras.STik-STockUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "STik STock";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF3400302FC9C0FF00941FD3 /* Build configuration list for PBXProject "STik STock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF3400542FC9C10000941FD3 /* Debug */,
+				AF3400552FC9C10000941FD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF3400562FC9C10000941FD3 /* Build configuration list for PBXNativeTarget "STik STock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF3400572FC9C10000941FD3 /* Debug */,
+				AF3400582FC9C10000941FD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF3400592FC9C10000941FD3 /* Build configuration list for PBXNativeTarget "STik STockTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF34005A2FC9C10000941FD3 /* Debug */,
+				AF34005B2FC9C10000941FD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF34005C2FC9C10000941FD3 /* Build configuration list for PBXNativeTarget "STik STockUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF34005D2FC9C10000941FD3 /* Debug */,
+				AF34005E2FC9C10000941FD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AF3401002FC9C10000941FD3 /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AF3401012FC9C10000941FD3 /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF3401002FC9C10000941FD3 /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AF34002D2FC9C0FF00941FD3 /* Project object */;
+}
